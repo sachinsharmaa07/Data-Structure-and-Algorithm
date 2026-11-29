@@ -104,3 +104,6 @@
 
 ## 2026-11-28
 - **DSA:** [Count Number of Nice Subarrays](https://leetcode.com/problems/count-number-of-nice-subarrays/) — `cpp`
+
+## 2026-11-29
+- **DSA:** [Continuous Subarray Sum](https://leetcode.com/problems/continuous-subarray-sum/) — `cpp`
