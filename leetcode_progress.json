@@ -416,7 +416,15 @@
       "date": "2026-11-29",
       "lang": "cpp",
       "category": "DSA"
+    },
+    {
+      "title": "Search Insert Position",
+      "titleSlug": "search-insert-position",
+      "timestamp": 1796127485,
+      "date": "2026-12-01",
+      "lang": "cpp",
+      "category": "DSA"
     }
   ],
-  "lastSyncedAt": "2026-12-01T02:07:57+00:00"
+  "lastSyncedAt": "2026-12-02T02:35:09+00:00"
 }

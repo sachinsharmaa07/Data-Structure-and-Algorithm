@@ -107,3 +107,6 @@
 
 ## 2026-11-29
 - **DSA:** [Continuous Subarray Sum](https://leetcode.com/problems/continuous-subarray-sum/) — `cpp`
+
+## 2026-12-01
+- **DSA:** [Search Insert Position](https://leetcode.com/problems/search-insert-position/) — `cpp`
