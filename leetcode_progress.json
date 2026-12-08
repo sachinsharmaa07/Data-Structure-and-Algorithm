@@ -424,7 +424,15 @@
       "date": "2026-12-01",
       "lang": "cpp",
       "category": "DSA"
+    },
+    {
+      "title": "Add Two Numbers",
+      "titleSlug": "add-two-numbers",
+      "timestamp": 1796743189,
+      "date": "2026-12-08",
+      "lang": "cpp",
+      "category": "DSA"
     }
   ],
-  "lastSyncedAt": "2026-12-08T02:01:43+00:00"
+  "lastSyncedAt": "2026-12-08T18:29:53+00:00"
 }

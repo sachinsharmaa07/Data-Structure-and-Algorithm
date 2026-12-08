@@ -110,3 +110,6 @@
 
 ## 2026-12-01
 - **DSA:** [Search Insert Position](https://leetcode.com/problems/search-insert-position/) — `cpp`
+
+## 2026-12-08
+- **DSA:** [Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) — `cpp`
