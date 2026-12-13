@@ -432,7 +432,39 @@
       "date": "2026-12-08",
       "lang": "cpp",
       "category": "DSA"
+    },
+    {
+      "title": "Missing Number",
+      "titleSlug": "missing-number",
+      "timestamp": 1797183550,
+      "date": "2026-12-13",
+      "lang": "cpp",
+      "category": "DSA"
+    },
+    {
+      "title": "Longest Consecutive Sequence",
+      "titleSlug": "longest-consecutive-sequence",
+      "timestamp": 1797184091,
+      "date": "2026-12-13",
+      "lang": "cpp",
+      "category": "DSA"
+    },
+    {
+      "title": "Move Zeroes",
+      "titleSlug": "move-zeroes",
+      "timestamp": 1797184297,
+      "date": "2026-12-13",
+      "lang": "cpp",
+      "category": "DSA"
+    },
+    {
+      "title": "Merge Sorted Array",
+      "titleSlug": "merge-sorted-array",
+      "timestamp": 1797184615,
+      "date": "2026-12-13",
+      "lang": "cpp",
+      "category": "DSA"
     }
   ],
-  "lastSyncedAt": "2026-12-13T04:28:43+00:00"
+  "lastSyncedAt": "2026-12-13T21:40:22+00:00"
 }

@@ -113,3 +113,9 @@
 
 ## 2026-12-08
 - **DSA:** [Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) — `cpp`
+
+## 2026-12-13
+- **DSA:** [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) — `cpp`
+- **DSA:** [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) — `cpp`
+- **DSA:** [Missing Number](https://leetcode.com/problems/missing-number/) — `cpp`
+- **DSA:** [Move Zeroes](https://leetcode.com/problems/move-zeroes/) — `cpp`
