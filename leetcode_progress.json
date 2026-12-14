@@ -464,7 +464,23 @@
       "date": "2026-12-13",
       "lang": "cpp",
       "category": "DSA"
+    },
+    {
+      "title": "Rotate Array",
+      "titleSlug": "rotate-array",
+      "timestamp": 1797232205,
+      "date": "2026-12-14",
+      "lang": "cpp",
+      "category": "DSA"
+    },
+    {
+      "title": "Maximum Subarray",
+      "titleSlug": "maximum-subarray",
+      "timestamp": 1797234587,
+      "date": "2026-12-14",
+      "lang": "cpp",
+      "category": "DSA"
     }
   ],
-  "lastSyncedAt": "2026-12-13T21:40:22+00:00"
+  "lastSyncedAt": "2026-12-14T14:09:43+00:00"
 }

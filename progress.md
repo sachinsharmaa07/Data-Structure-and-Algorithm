@@ -119,3 +119,7 @@
 - **DSA:** [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) — `cpp`
 - **DSA:** [Missing Number](https://leetcode.com/problems/missing-number/) — `cpp`
 - **DSA:** [Move Zeroes](https://leetcode.com/problems/move-zeroes/) — `cpp`
+
+## 2026-12-14
+- **DSA:** [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) — `cpp`
+- **DSA:** [Rotate Array](https://leetcode.com/problems/rotate-array/) — `cpp`
