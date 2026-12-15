@@ -123,3 +123,7 @@
 ## 2026-12-14
 - **DSA:** [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) — `cpp`
 - **DSA:** [Rotate Array](https://leetcode.com/problems/rotate-array/) — `cpp`
+
+## 2026-12-15
+- **DSA:** [Factorial Trailing Zeroes](https://leetcode.com/problems/factorial-trailing-zeroes/) — `cpp`
+- **DSA:** [Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/) — `cpp`
