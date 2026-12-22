@@ -127,3 +127,6 @@
 ## 2026-12-15
 - **DSA:** [Factorial Trailing Zeroes](https://leetcode.com/problems/factorial-trailing-zeroes/) — `cpp`
 - **DSA:** [Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/) — `cpp`
+
+## 2026-12-22
+- **DSA:** [3Sum](https://leetcode.com/problems/3sum/) — `cpp`
