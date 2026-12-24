@@ -130,3 +130,8 @@
 
 ## 2026-12-22
 - **DSA:** [3Sum](https://leetcode.com/problems/3sum/) — `cpp`
+
+## 2026-12-24
+- **DSA:** [4Sum](https://leetcode.com/problems/4sum/) — `cpp`
+- **DSA:** [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) — `cpp`
+- **DSA:** [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) — `cpp`
