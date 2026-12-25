@@ -135,3 +135,8 @@
 - **DSA:** [4Sum](https://leetcode.com/problems/4sum/) — `cpp`
 - **DSA:** [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) — `cpp`
 - **DSA:** [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) — `cpp`
+
+## 2026-12-25
+- **DSA:** [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) — `cpp`
+- **DSA:** [Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list/) — `cpp`
+- **DSA:** [Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) — `cpp`

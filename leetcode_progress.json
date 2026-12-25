@@ -528,7 +528,31 @@
       "date": "2026-12-24",
       "lang": "cpp",
       "category": "DSA"
+    },
+    {
+      "title": "Middle of the Linked List",
+      "titleSlug": "middle-of-the-linked-list",
+      "timestamp": 1798193419,
+      "date": "2026-12-25",
+      "lang": "cpp",
+      "category": "DSA"
+    },
+    {
+      "title": "Reverse Linked List",
+      "titleSlug": "reverse-linked-list",
+      "timestamp": 1798197760,
+      "date": "2026-12-25",
+      "lang": "cpp",
+      "category": "DSA"
+    },
+    {
+      "title": "Merge Two Sorted Lists",
+      "titleSlug": "merge-two-sorted-lists",
+      "timestamp": 1798198105,
+      "date": "2026-12-25",
+      "lang": "cpp",
+      "category": "DSA"
     }
   ],
-  "lastSyncedAt": "2026-12-25T06:02:48+00:00"
+  "lastSyncedAt": "2026-12-25T13:49:50+00:00"
 }
