@@ -140,3 +140,9 @@
 - **DSA:** [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) — `cpp`
 - **DSA:** [Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list/) — `cpp`
 - **DSA:** [Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) — `cpp`
+
+## 2026-12-29
+- **DSA:** [Intersection of Two Linked Lists](https://leetcode.com/problems/intersection-of-two-linked-lists/) — `cpp`
+- **DSA:** [Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/) — `cpp`
+- **DSA:** [Linked List Cycle II](https://leetcode.com/problems/linked-list-cycle-ii/) — `cpp`
+- **DSA:** [Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) — `cpp`

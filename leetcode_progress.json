@@ -552,7 +552,39 @@
       "date": "2026-12-25",
       "lang": "cpp",
       "category": "DSA"
+    },
+    {
+      "title": "Remove Nth Node From End of List",
+      "titleSlug": "remove-nth-node-from-end-of-list",
+      "timestamp": 1798568415,
+      "date": "2026-12-29",
+      "lang": "cpp",
+      "category": "DSA"
+    },
+    {
+      "title": "Intersection of Two Linked Lists",
+      "titleSlug": "intersection-of-two-linked-lists",
+      "timestamp": 1798568537,
+      "date": "2026-12-29",
+      "lang": "cpp",
+      "category": "DSA"
+    },
+    {
+      "title": "Linked List Cycle",
+      "titleSlug": "linked-list-cycle",
+      "timestamp": 1798568653,
+      "date": "2026-12-29",
+      "lang": "cpp",
+      "category": "DSA"
+    },
+    {
+      "title": "Linked List Cycle II",
+      "titleSlug": "linked-list-cycle-ii",
+      "timestamp": 1798568887,
+      "date": "2026-12-29",
+      "lang": "cpp",
+      "category": "DSA"
     }
   ],
-  "lastSyncedAt": "2026-12-29T07:10:30+00:00"
+  "lastSyncedAt": "2026-12-29T19:59:01+00:00"
 }
