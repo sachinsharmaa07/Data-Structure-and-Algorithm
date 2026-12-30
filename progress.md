@@ -146,3 +146,6 @@
 - **DSA:** [Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/) — `cpp`
 - **DSA:** [Linked List Cycle II](https://leetcode.com/problems/linked-list-cycle-ii/) — `cpp`
 - **DSA:** [Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) — `cpp`
+
+## 2026-12-30
+- **DSA:** [Palindrome Linked List](https://leetcode.com/problems/palindrome-linked-list/) — `cpp`
