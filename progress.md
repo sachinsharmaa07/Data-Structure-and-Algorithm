@@ -149,3 +149,5 @@
 
 ## 2026-12-30
 - **DSA:** [Palindrome Linked List](https://leetcode.com/problems/palindrome-linked-list/) — `cpp`
+- **DSA:** [Rotate List](https://leetcode.com/problems/rotate-list/) — `cpp`
+- **DSA:** [Sort List](https://leetcode.com/problems/sort-list/) — `cpp`

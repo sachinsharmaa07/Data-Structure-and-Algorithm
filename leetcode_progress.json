@@ -592,7 +592,23 @@
       "date": "2026-12-30",
       "lang": "cpp",
       "category": "DSA"
+    },
+    {
+      "title": "Rotate List",
+      "titleSlug": "rotate-list",
+      "timestamp": 1798613032,
+      "date": "2026-12-30",
+      "lang": "cpp",
+      "category": "DSA"
+    },
+    {
+      "title": "Sort List",
+      "titleSlug": "sort-list",
+      "timestamp": 1798653994,
+      "date": "2026-12-30",
+      "lang": "cpp",
+      "category": "DSA"
     }
   ],
-  "lastSyncedAt": "2026-12-30T06:32:23+00:00"
+  "lastSyncedAt": "2026-12-30T23:44:39+00:00"
 }
