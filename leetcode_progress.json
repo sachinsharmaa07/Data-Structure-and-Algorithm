@@ -608,7 +608,47 @@
       "date": "2026-12-30",
       "lang": "cpp",
       "category": "DSA"
+    },
+    {
+      "title": "Climbing Stairs",
+      "titleSlug": "climbing-stairs",
+      "timestamp": 1798825837,
+      "date": "2027-01-01",
+      "lang": "cpp",
+      "category": "DSA"
+    },
+    {
+      "title": "House Robber",
+      "titleSlug": "house-robber",
+      "timestamp": 1798826260,
+      "date": "2027-01-01",
+      "lang": "cpp",
+      "category": "DSA"
+    },
+    {
+      "title": "House Robber II",
+      "titleSlug": "house-robber-ii",
+      "timestamp": 1798826577,
+      "date": "2027-01-01",
+      "lang": "cpp",
+      "category": "DSA"
+    },
+    {
+      "title": "Min Cost Climbing Stairs",
+      "titleSlug": "min-cost-climbing-stairs",
+      "timestamp": 1798826769,
+      "date": "2027-01-01",
+      "lang": "cpp",
+      "category": "DSA"
+    },
+    {
+      "title": "First Bad Version",
+      "titleSlug": "first-bad-version",
+      "timestamp": 1798827392,
+      "date": "2027-01-01",
+      "lang": "cpp",
+      "category": "DSA"
     }
   ],
-  "lastSyncedAt": "2027-01-01T06:57:24+00:00"
+  "lastSyncedAt": "2027-01-01T19:53:32+00:00"
 }

@@ -151,3 +151,10 @@
 - **DSA:** [Palindrome Linked List](https://leetcode.com/problems/palindrome-linked-list/) — `cpp`
 - **DSA:** [Rotate List](https://leetcode.com/problems/rotate-list/) — `cpp`
 - **DSA:** [Sort List](https://leetcode.com/problems/sort-list/) — `cpp`
+
+## 2027-01-01
+- **DSA:** [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) — `cpp`
+- **DSA:** [First Bad Version](https://leetcode.com/problems/first-bad-version/) — `cpp`
+- **DSA:** [House Robber](https://leetcode.com/problems/house-robber/) — `cpp`
+- **DSA:** [House Robber II](https://leetcode.com/problems/house-robber-ii/) — `cpp`
+- **DSA:** [Min Cost Climbing Stairs](https://leetcode.com/problems/min-cost-climbing-stairs/) — `cpp`
